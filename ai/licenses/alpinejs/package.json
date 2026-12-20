@@ -1,0 +1,57 @@
+{
+  "bugs": {
+    "url": "https://github.com/alpinejs/alpine/issues"
+  },
+  "dist": {
+    "shasum": "549e056c3b75e57c0f23076a13cde09da684ba0a",
+    "tarball": "https://registry.npmjs.org/alpinejs/-/alpinejs-3.14.1.tgz",
+    "fileCount": 67,
+    "integrity": "sha512-ICar8UsnRZAYvv/fCNfNeKMXNoXGUfwHrjx7LqXd08zIP95G2d9bAOuaL97re+1mgt/HojqHsfdOLo/A5LuWgQ==",
+    "signatures": [
+      {
+        "sig": "MEUCIDsupNmJf4Tlof6Q4m6USpuwYy3dQpvCm4f0UbA3plLiAiEAm9YTDYBV4mNZFDP2x5EL0yKuefLSAA3UbnlPncBojL4=",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "unpackedSize": 542095
+  },
+  "main": "dist/module.cjs.js",
+  "name": "alpinejs",
+  "unpkg": "dist/cdn.min.js",
+  "author": {
+    "name": "Caleb Porzio"
+  },
+  "module": "dist/module.esm.js",
+  "gitHead": "b4fa14e49d8175fc29b6e8a46f4e016d741b75a4",
+  "license": "MIT",
+  "_npmUser": {
+    "name": "calebporzio",
+    "email": "calebporzio@gmail.com"
+  },
+  "homepage": "https://alpinejs.dev",
+  "repository": {
+    "url": "git+https://github.com/alpinejs/alpine.git",
+    "type": "git",
+    "directory": "packages/alpinejs"
+  },
+  "_npmVersion": "10.1.0",
+  "description": "The rugged, minimal JavaScript framework",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "calebporzio",
+      "email": "calebporzio@gmail.com"
+    }
+  ],
+  "_nodeVersion": "20.8.0",
+  "dependencies": {
+    "@vue/reactivity": "~3.1.1"
+  },
+  "_hasShrinkwrap": false,
+  "_npmOperationalInternal": {
+    "tmp": "tmp/alpinejs_3.14.1_1718708958701_0.6144568407017841",
+    "host": "s3://npm-registry-packages"
+  },
+  "_id": "alpinejs@3.14.1",
+  "version": "3.14.1"
+}

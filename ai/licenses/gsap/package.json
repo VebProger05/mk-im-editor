@@ -1,0 +1,74 @@
+{
+  "bugs": {
+    "url": "https://gsap.com/community/"
+  },
+  "dist": {
+    "shasum": "136c02dad4c673b441bdb1ca00104bfcb4eae7f4",
+    "tarball": "https://registry.npmjs.org/gsap/-/gsap-3.12.5.tgz",
+    "fileCount": 114,
+    "integrity": "sha512-srBfnk4n+Oe/ZnMIOXt3gT605BX9x5+rh/prT2F1SsNJsU1XuMiP0E2aptW481OnonOGACZWBqseH5Z7csHxhQ==",
+    "signatures": [
+      {
+        "sig": "MEUCIFJsSAQKsrnccwNp+DpJppD3Twg2t9OWaFbZpqmda5MJAiEA2bGxHyCDJcPbvnAOcVJ0KzSQB1RLG1tqfu5mzKa2ssI=",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "unpackedSize": 3973699
+  },
+  "main": "dist/gsap.js",
+  "name": "gsap",
+  "types": "types/index.d.ts",
+  "module": "index.js",
+  "license": "Standard 'no charge' license: https://gsap.com/standard-license. Club GSAP members get more: https://gsap.com/licensing/. Why GreenSock doesn't employ an MIT license: https://gsap.com/why-license/",
+  "_npmUser": {
+    "name": "greensock",
+    "email": "info@greensock.com"
+  },
+  "homepage": "https://gsap.com",
+  "keywords": [
+    "GSAP",
+    "GreenSock",
+    "animation",
+    "MotionPathPlugin",
+    "motion",
+    "motionPath",
+    "matchMedia",
+    "easing",
+    "ScrollTrigger",
+    "ScrollSmoother",
+    "Observer",
+    "JavaScript",
+    "PixiPlugin",
+    "CustomEase",
+    "Flip",
+    "SVG",
+    "3D",
+    "2D",
+    "transform",
+    "morph",
+    "morphing",
+    "tweening"
+  ],
+  "repository": {
+    "url": "git+https://github.com/greensock/GSAP.git",
+    "type": "git"
+  },
+  "_npmVersion": "9.8.1",
+  "description": "GSAP is a framework-agnostic JavaScript animation library that turns developers into animation superheroes. Build high-performance animations that work in **every** major browser. Animate CSS, SVG, canvas, React, Vue, WebGL, colors, strings, motion paths,",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "greensock",
+      "email": "info@greensock.com"
+    }
+  ],
+  "sideEffects": false,
+  "_nodeVersion": "18.16.0",
+  "_hasShrinkwrap": false,
+  "_npmOperationalInternal": {
+    "tmp": "tmp/gsap_3.12.5_1705616752146_0.7614727472363465",
+    "host": "s3://npm-registry-packages"
+  },
+  "_id": "gsap@3.12.5",
+  "version": "3.12.5"
+}

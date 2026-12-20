@@ -1,0 +1,92 @@
+{
+  "bugs": {
+    "url": "https://github.com/FortAwesome/Font-Awesome/issues"
+  },
+  "dist": {
+    "shasum": "310fe90cb5a8dee9698833171b98e7835404293d",
+    "tarball": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.5.2.tgz",
+    "fileCount": 2134,
+    "integrity": "sha512-hRILoInAx8GNT5IMkrtIt9blOdrqHOnPBH+k70aWUAqPZPgopb9G5EQJFpaBx/S8zp2fC+mPW349Bziuk1o28Q==",
+    "signatures": [
+      {
+        "sig": "MEYCIQCz+Z5twY/zDcmIV84ynmo/pXu14ke/2v9Dfr3SBcRz/QIhAKsH7GSJJ530viEbrRo84jf3D0eIZUYrnRivodySzM5d",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "unpackedSize": 18137860
+  },
+  "main": "js/fontawesome.js",
+  "name": "@fortawesome/fontawesome-free",
+  "style": "css/fontawesome.css",
+  "author": {
+    "url": "https://github.com/orgs/FortAwesome/people",
+    "name": "The Font Awesome Team"
+  },
+  "engines": {
+    "node": ">=6"
+  },
+  "gitHead": "2c154906a36774c3030f4723cecd074f8674e6a8",
+  "license": "(CC-BY-4.0 AND OFL-1.1 AND MIT)",
+  "scripts": {
+    "postinstall": "node attribution.js"
+  },
+  "_npmUser": {
+    "name": "robmadole",
+    "email": "robmadole@gmail.com"
+  },
+  "homepage": "https://fontawesome.com",
+  "keywords": [
+    "font",
+    "awesome",
+    "fontawesome",
+    "icon",
+    "svg",
+    "bootstrap"
+  ],
+  "repository": {
+    "url": "git+https://github.com/FortAwesome/Font-Awesome.git",
+    "type": "git"
+  },
+  "_npmVersion": "9.9.0",
+  "description": "The iconic font, CSS, and SVG framework",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "jasonlundien",
+      "email": "jason@fontawesome.com"
+    },
+    {
+      "name": "devoto13",
+      "email": "devoto13@gmail.com"
+    },
+    {
+      "name": "jrjohnson",
+      "email": "jon.johnson@ucsf.edu"
+    },
+    {
+      "name": "robmadole",
+      "email": "robmadole@gmail.com"
+    },
+    {
+      "name": "supercodepoet",
+      "email": "travis@travischase.me"
+    },
+    {
+      "name": "fortawesome-admin",
+      "email": "admin@fortawesome.com"
+    },
+    {
+      "name": "mwilkerson",
+      "email": "mwilkerson@gmail.com"
+    }
+  ],
+  "_nodeVersion": "14.21.3",
+  "dependencies": {},
+  "_hasShrinkwrap": false,
+  "_npmOperationalInternal": {
+    "tmp": "tmp/fontawesome-free_6.5.2_1712082417754_0.48519659559538786",
+    "host": "s3://npm-registry-packages"
+  },
+  "_id": "@fortawesome/fontawesome-free@6.5.2",
+  "version": "6.5.2"
+}

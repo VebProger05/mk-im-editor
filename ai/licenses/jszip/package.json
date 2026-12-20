@@ -1,0 +1,116 @@
+{
+  "bugs": {
+    "url": "https://github.com/Stuk/jszip/issues"
+  },
+  "dist": {
+    "shasum": "34aee70eb18ea1faec2f589208a157d1feb091c2",
+    "tarball": "https://registry.npmjs.org/jszip/-/jszip-3.10.1.tgz",
+    "fileCount": 54,
+    "integrity": "sha512-xXDvecyTpGLrqFrvkrUSoxxfJI5AH7U8zxxtVclpsUtMCq4JQ290LY8AW5c7Ggnr/Y/oK+bQMbqK2qmtk3pN4g==",
+    "signatures": [
+      {
+        "sig": "MEUCIA/KF+und+7Xjzydzc/NU3Z/1fS5fFF3VRtNa29x8elvAiEAnUvSvG3G1efyKauTq6jIJ0GiYSnWJ0qLSbjef4yEtIw=",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "unpackedSize": 762000,
+    "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi6antACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmq9Ww/9Fqa/voZs4ab7IMczPjB7F382de7esyZn8Ev99DQI2Z6K5TkN\r\n6h97Umm/j9MkuL4zyg5Xk2T/Gj4/AR18+5MgfZwIWRfDsiH89hRG0HmAZJk5\r\nTqL4i/EjIh86X/BAVTuif9ta+4Ywpw5mA3qcHq99MwIbTLr+1PdMEHhYyOVg\r\nbdhaK208s8ahXqvTSk2266JcfPcD/MHMJHav0DU5o8OsGWzOzx8v1RgtSeGN\r\nTLUYWXjo0LyKzWF1hZaFlJkTX3LNacGYjDGcAoRW0degL960ozVpju+svkYf\r\n2D49daww4mEHpjzALZm9HvxiV12+J34/tKqAR6LD1dKhqozryna1xOv2hBk4\r\nPyDRxx/U5y8N3NaNu5AzlKzZev6J9G+u+eZQjkKCrRHS+XAsKaQWQHDH8Cl5\r\ne2gvB4NpNUW8t1QrJPpImKmIdrO9sMRKFxqeapXEmYu4c5DHLcYvdG4vK13c\r\nA4Ozuc9ka0lV+O2X5KVHZca8JFyjcT1p5x4AdGW3IfeoGmzaqyHDK8KeZaws\r\nnyC6v7n75ZaDjyoNQsEC8C/dsTLp3v5pIonpoa+jLovf5xevXDvObH4d/8cu\r\nv0v60q+QzjhJrqDy0QFLyMAjLy6DyV1H/4jUbmlss1P/dlJpOcmAC0PI+pWX\r\nnI3LegGoX/NoMaRU2TF1OvhXMFMptLoM3CM=\r\n=0kOb\r\n-----END PGP SIGNATURE-----\r\n"
+  },
+  "main": "./lib/index",
+  "name": "jszip",
+  "types": "./index.d.ts",
+  "author": {
+    "name": "Stuart Knightley",
+    "email": "stuart@stuartk.com"
+  },
+  "browser": {
+    "./lib/index": "./dist/jszip.min.js",
+    "readable-stream": "./lib/readable-stream-browser.js"
+  },
+  "gitHead": "0f2f1e4d0509514417db83fe5b86bde90e0ffe8d",
+  "license": "(MIT OR GPL-3.0-or-later)",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "npm run test-node && npm run test-browser && tsc",
+    "benchmark": "npm run benchmark-node && npm run benchmark-browser",
+    "test-node": "qunit --require ./test/helpers/test-utils.js --require ./test/helpers/node-test-utils.js test/asserts/",
+    "test-browser": "grunt build && node test/run.js --test",
+    "benchmark-node": "node test/benchmark/node.js",
+    "benchmark-browser": "node test/run.js --benchmark"
+  },
+  "_npmUser": {
+    "name": "stuk",
+    "email": "npm@website.stuartk.com"
+  },
+  "homepage": "https://github.com/Stuk/jszip#readme",
+  "keywords": [
+    "zip",
+    "deflate",
+    "inflate"
+  ],
+  "repository": {
+    "url": "git+https://github.com/Stuk/jszip.git",
+    "type": "git"
+  },
+  "_npmVersion": "6.14.17",
+  "description": "Create, read and edit .zip files with JavaScript http://stuartk.com/jszip",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "dduponchel",
+      "email": "d.duponchel@gmail.com"
+    },
+    {
+      "name": "cwmma",
+      "email": "calvin.metcalf@gmail.com"
+    },
+    {
+      "name": "stuk",
+      "email": "npm@website.stuartk.com"
+    }
+  ],
+  "_nodeVersion": "14.19.3",
+  "contributors": [
+    {
+      "name": "Franz Buchinger"
+    },
+    {
+      "name": "António Afonso"
+    },
+    {
+      "name": "David Duponchel"
+    },
+    {
+      "name": "yiminghe"
+    }
+  ],
+  "dependencies": {
+    "lie": "~3.3.0",
+    "pako": "~1.0.2",
+    "setimmediate": "^1.0.5",
+    "readable-stream": "~2.3.6"
+  },
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "tmp": "0.0.28",
+    "grunt": "~0.4.1",
+    "qunit": "~2.9.2",
+    "eslint": "^8.18.0",
+    "benchmark": "^2.1.4",
+    "grunt-cli": "~1.1.0",
+    "browserify": "~13.0.0",
+    "playwright": "^1.15.2",
+    "typescript": "^4.6.3",
+    "http-server": "^13.0.2",
+    "jszip-utils": "~0.0.2",
+    "grunt-browserify": "~5.0.0",
+    "grunt-contrib-uglify": "~4.0.1",
+    "package-json-versionify": "1.0.2"
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/jszip_3.10.1_1659480556847_0.9892373792989435",
+    "host": "s3://npm-registry-packages"
+  },
+  "_id": "jszip@3.10.1",
+  "version": "3.10.1"
+}

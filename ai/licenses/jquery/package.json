@@ -1,0 +1,167 @@
+{
+  "bugs": {
+    "url": "https://github.com/jquery/jquery/issues"
+  },
+  "dist": {
+    "shasum": "083ef98927c9a6a74d05a6af02806566d16274de",
+    "tarball": "https://registry.npmjs.org/jquery/-/jquery-3.7.1.tgz",
+    "fileCount": 125,
+    "integrity": "sha512-m4avr8yL8kmFN8psrbFFFmB/If14iN5o9nw/NgnnM+kybDJpRsAynV2BsfpTYrTRysYUdADVD7CkUUizgkpLfg==",
+    "signatures": [
+      {
+        "sig": "MEUCIFGjEjlmHHrLubZ8IAx/rrhJLpnmUtQgNiuvA8kyDabbAiEApoI0yIbxC4ZzPP7VG8KdyA7+yak8r5dx+uHtZBWPekk=",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "unpackedSize": 1246374
+  },
+  "main": "dist/jquery.js",
+  "name": "jquery",
+  "husky": {
+    "hooks": {
+      "commit-msg": "commitplease .git/COMMIT_EDITMSG",
+      "pre-commit": "grunt lint:newer qunit_fixture"
+    }
+  },
+  "title": "jQuery",
+  "author": {
+    "url": "https://github.com/jquery/jquery/blob/3.7.1/AUTHORS.txt",
+    "name": "OpenJS Foundation and other contributors"
+  },
+  "gitHead": "fde1f76e2799dd877c176abde0ec836553246991",
+  "license": "MIT",
+  "scripts": {
+    "test": "npm run test:browserless && npm run test:slim && npm run test:no-deprecated && npm run test:selector-native && grunt && grunt test:slow && grunt karma:main && grunt karma:amd",
+    "build": "npm install && npm run build-all-variants",
+    "start": "grunt watch",
+    "jenkins": "npm run test:browserless",
+    "test:amd": "grunt && grunt karma:amd",
+    "test:slim": "grunt test:prepare && grunt custom:slim && grunt karma:main",
+    "test:browser": "grunt && grunt karma:main",
+    "test:browserless": "grunt && npm run test:node_smoke_tests && grunt test:slow",
+    "build-all-variants": "grunt custom:slim --filename=jquery.slim.js && grunt custom",
+    "test:no-deprecated": "grunt test:prepare && grunt custom:-deprecated && grunt karma:main",
+    "test:selector-native": "grunt test:prepare && grunt custom:-selector && grunt karma:main",
+    "test:node_smoke_tests": "npm run test:node_smoke_tests:full && npm run test:node_smoke_tests:slim",
+    "test:node_smoke_tests:full": "grunt node_smoke_tests:./dist/jquery.js",
+    "test:node_smoke_tests:slim": "grunt node_smoke_tests:./dist/jquery.slim.js"
+  },
+  "_npmUser": {
+    "name": "timmywil",
+    "email": "04.picky.vireo@icloud.com"
+  },
+  "homepage": "https://jquery.com",
+  "keywords": [
+    "jquery",
+    "javascript",
+    "browser",
+    "library"
+  ],
+  "repository": {
+    "url": "git+https://github.com/jquery/jquery.git",
+    "type": "git"
+  },
+  "_npmVersion": "9.6.7",
+  "description": "JavaScript library for DOM operations",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "dmethvin",
+      "email": "dave.methvin@gmail.com"
+    },
+    {
+      "name": "timmywil",
+      "email": "04.picky.vireo@icloud.com"
+    },
+    {
+      "name": "mgol",
+      "email": "m.goleb@gmail.com"
+    },
+    {
+      "name": "openjsfoundation",
+      "email": "npm@openjsf.org"
+    }
+  ],
+  "_nodeVersion": "18.17.1",
+  "commitplease": {
+    "nohook": true,
+    "components": [
+      "Docs",
+      "Tests",
+      "Build",
+      "Support",
+      "Release",
+      "Core",
+      "Ajax",
+      "Attributes",
+      "Callbacks",
+      "CSS",
+      "Data",
+      "Deferred",
+      "Deprecated",
+      "Dimensions",
+      "Effects",
+      "Event",
+      "Manipulation",
+      "Offset",
+      "Queue",
+      "Selector",
+      "Serialize",
+      "Traversing",
+      "Wrap"
+    ],
+    "markerPattern": "^((clos|fix|resolv)(e[sd]|ing))|^(refs?)",
+    "ticketPattern": "^((Closes|Fixes) ([a-zA-Z]{2,}-)[0-9]+)|^(Refs? [^#])"
+  },
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "q": "1.5.1",
+    "grunt": "1.5.3",
+    "husky": "4.2.5",
+    "jsdom": "19.0.0",
+    "karma": "6.4.1",
+    "qunit": "2.9.2",
+    "sinon": "2.3.7",
+    "colors": "1.4.0",
+    "core-js": "2.6.5",
+    "gzip-js": "0.3.2",
+    "raw-body": "2.3.3",
+    "bootstrap": "5.3.0",
+    "grunt-cli": "1.4.3",
+    "requirejs": "2.3.6",
+    "testswarm": "1.1.2",
+    "uglify-js": "3.4.7",
+    "@babel/core": "7.3.3",
+    "grunt-babel": "8.0.0",
+    "grunt-karma": "4.0.2",
+    "grunt-newer": "1.3.0",
+    "karma-qunit": "4.1.2",
+    "commitplease": "3.2.0",
+    "grunt-eslint": "22.0.0",
+    "grunt-npmcopy": "0.2.0",
+    "grunt-jsonlint": "2.1.2",
+    "load-grunt-tasks": "5.1.0",
+    "grunt-git-authors": "3.2.0",
+    "karma-ie-launcher": "1.0.0",
+    "playwright-webkit": "1.30.0",
+    "grunt-compare-size": "0.4.2",
+    "grunt-contrib-watch": "1.1.0",
+    "native-promise-only": "0.8.1",
+    "strip-json-comments": "2.0.1",
+    "eslint-config-jquery": "3.0.0",
+    "grunt-contrib-uglify": "3.4.0",
+    "karma-jsdom-launcher": "12.0.0",
+    "promises-aplus-tests": "2.1.2",
+    "karma-chrome-launcher": "3.1.1",
+    "karma-webkit-launcher": "2.1.0",
+    "karma-firefox-launcher": "2.1.2",
+    "karma-browserstack-launcher": "1.6.0",
+    "@babel/plugin-transform-for-of": "7.2.0"
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/jquery_3.7.1_1693229962753_0.08647899688700456",
+    "host": "s3://npm-registry-packages"
+  },
+  "_id": "jquery@3.7.1",
+  "version": "3.7.1"
+}

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta name="mk-im-edition" content="pages">
+<script src="ai/isolation.js"></script>
+<script src="ai/platform.js"></script>
+<script src="ai/project-files.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Live Editor · Mk_Im AI</title>
+<link rel="icon" type="image/png" href="ai/brand/mk-im-logo.png">
+<link rel="stylesheet" href="ai/fonts.css">
+<link rel="stylesheet" href="ai/assistant.css">
+<style>
+:root{--bg:#1c1b29;--side:#232236;--bar:#1c1b29;--line:#34324d;--fg:#e6e4f2;--dim:#8f8cab;--acc:#8b8cff;--accd:#7677f0;--tint:rgba(139,140,255,.18);--coral:#ff8a6b;--ed:#171624;--r:10px}
+body.light{--bg:#fffdf8;--side:#f6f1e6;--bar:#fffdf8;--line:#e7dfcf;--fg:#2b2a33;--dim:#7a7585;--acc:#4f46e5;--accd:#4338ca;--tint:rgba(79,70,229,.11);--coral:#ff6f5e;--ed:#fffdf8}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;background:var(--bg);color:var(--fg);font:15px "Nunito","Open Sans",Arial,sans-serif;overflow:hidden}
+button{font:inherit}
+#top{position:relative;display:flex;align-items:center;gap:14px;height:56px;padding:0 16px;background:var(--bar);border-bottom:1px solid var(--line);flex:none}
+#top .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.2px;color:var(--fg);white-space:nowrap}
+#top .logo img{display:block;flex:none;width:34px;height:34px;object-fit:contain}
+#top button{background:none;border:0;color:var(--fg);padding:6px 10px;border-radius:4px;cursor:pointer;white-space:nowrap}
+#top button:hover{background:rgba(127,127,127,.25)}
+button:focus-visible{outline:2px solid var(--acc)}
+#top button.on{background:var(--tint)}
+#top .run{background:var(--acc);color:#fff;font-weight:700;border-radius:8px}
+#top .run:hover{background:var(--accd)}
+#top .sep{width:1px;height:18px;background:var(--line);margin:0 6px;flex:none}
+#top .sp{flex:1}
+#top #burger{flex:none;width:38px;height:38px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0;border-radius:11px;cursor:pointer;background:var(--bg);border:1.5px solid var(--line);transition:border-color .15s,background .15s}
+#top #burger:hover,#top #burger[aria-expanded="true"]{border-color:var(--acc);background:var(--tint)}
+#burger span{display:block;width:18px;height:2px;border-radius:2px;background:var(--acc);transition:transform .2s,opacity .2s}
+#burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+#burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+#menu{position:absolute;left:16px;top:60px;z-index:60;min-width:260px;max-width:calc(100vw - 32px);max-height:calc(100vh - 72px);overflow:auto;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(60,50,30,.18)}
+#menu[hidden]{display:none}
+#menu button{display:flex;align-items:center;width:100%;text-align:left;padding:9px 12px;border-radius:9px;gap:8px}
+#menu button[data-k]::after{content:attr(data-k);margin-left:auto;padding-left:20px;color:var(--dim);font-size:11px}
+#menu button.run{margin-bottom:2px}
+#menu button.run::after{color:rgba(255,255,255,.85)}
+#menu hr{border:0;border-top:1px solid var(--line);margin:5px 4px}
+#main{flex:1;display:grid;grid-template-columns:var(--sw,200px) minmax(0,var(--left,45%)) 5px minmax(0,1fr);min-height:0}
+body.noside #main{--sw:0px}
+body.noside #side{display:none}
+#side{display:flex;flex-direction:column;min-width:0;background:var(--side);border-right:1px solid var(--line)}
+.sh{display:flex;align-items:center;height:35px;padding:0 8px 0 12px;flex:none}
+.sh b{font-weight:600;margin-right:auto}
+.ib{background:none;border:0;color:var(--fg);cursor:pointer;border-radius:3px;padding:2px 7px}
+.ib:hover{background:rgba(127,127,127,.3)}
+#tree{flex:1;overflow:auto}
+.it{display:flex;align-items:center;gap:7px;height:26px;padding:0 6px 0 12px;cursor:pointer;white-space:nowrap}
+.it:hover{background:rgba(127,127,127,.15)}
+.it.act{background:var(--tint);color:var(--fg);font-weight:700}
+.it{border-radius:8px;margin:1px 6px;padding-left:8px}
+.it i{width:9px;height:9px;border-radius:2px;flex:none;background:var(--dim)}
+.it .n{flex:1;overflow:hidden;text-overflow:ellipsis}
+.it .ib{visibility:hidden;font-size:12px}
+.it:hover .ib,.it.act .ib{visibility:visible}
+#ed{display:flex;flex-direction:column;min-width:0}
+#tabs{display:flex;height:35px;flex:none;background:var(--side);overflow-x:auto}
+.tab{display:flex;align-items:center;gap:8px;padding:0 6px 0 12px;border-right:1px solid var(--line);border-top:2px solid transparent;cursor:pointer;white-space:nowrap;color:var(--dim)}
+.tab.act{background:var(--ed);color:var(--fg);border-top-color:var(--coral);font-weight:700}
+.tab .x{background:none;border:0;color:inherit;border-radius:3px;cursor:pointer;padding:0 5px;font-size:15px;line-height:1.2}
+.tab .x:hover{background:rgba(127,127,127,.3)}
+#tabs .plus{padding:0 12px;border:0;background:none;color:var(--fg);cursor:pointer;font-size:16px}
+#tabs .plus:hover{background:rgba(127,127,127,.25)}
+#editorWrap{position:relative;flex:1;min-height:0;background:var(--ed)}
+#editor{position:absolute;inset:0}
+#msg,#empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);text-align:center;padding:20px;background:var(--ed);z-index:2}
+#empty{display:none}
+#split{background:var(--line);cursor:col-resize}
+.pbar .dots{display:flex;gap:6px;margin-right:4px}
+.pbar .dots i{width:11px;height:11px;border-radius:50%;background:#ff6b6b}
+.pbar .dots i:nth-child(2){background:#ffc542}
+.pbar .dots i:nth-child(3){background:#3ddc84}
+.pbar #pname{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 14px;font-size:12px;color:var(--dim)}
+.pbar #pname:empty{display:none}
+.pbar b{flex:none;white-space:nowrap}
+.pbar #pname{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dev{display:flex;gap:2px;flex:none}
+.dev button{white-space:nowrap;padding:3px 8px;font-size:13px}
+#split:hover,#split.drag{background:var(--acc)}
+#right{display:flex;flex-direction:column;min-width:0;background:var(--side)}
+.pbar{display:flex;align-items:center;gap:6px;height:35px;padding:0 10px;background:var(--side);border-bottom:1px solid var(--line);flex:none}
+.pbar b{font-weight:600}
+.pbar #pname{margin-right:auto;margin-left:6px}
+.dev button{background:none;border:1px solid transparent;color:var(--fg);border-radius:4px;padding:3px 8px;cursor:pointer}
+.dev button{border-radius:8px}
+.dev button.on{border-color:var(--acc);background:var(--tint);font-weight:700}
+#stage{flex:1;min-height:0;display:flex;justify-content:center;background:color-mix(in srgb,var(--side) 60%,var(--line));overflow:auto}
+iframe{width:100%;height:100%;border:0;background:#fff}
+#cons{flex:none;height:170px;display:flex;flex-direction:column;background:var(--bg);border-top:1px solid var(--line)}
+#cons.min{height:30px}
+#cbar{display:flex;align-items:center;gap:8px;height:30px;padding:0 10px;background:var(--side);flex:none;cursor:pointer}
+#cbar b{font-weight:600;margin-right:auto}
+#cbar button{background:none;border:0;color:var(--fg);cursor:pointer;padding:2px 6px;border-radius:3px}
+#cbar button:hover{background:rgba(127,127,127,.25)}
+#cnt{background:#f14c4c;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;display:none}
+#log{flex:1;overflow:auto;margin:0;padding:6px 10px;font:12px Consolas,Menlo,monospace;white-space:pre-wrap}
+#log div{padding:2px 0;border-bottom:1px solid var(--line)}
+.l-warn{color:#cca700}.l-error{color:#f14c4c}.l-info{color:#3794ff}
+#status{display:flex;align-items:center;gap:16px;height:26px;padding:0 16px;background:var(--side);color:var(--dim);border-top:1px solid var(--line);font-size:12px;flex:none;overflow:hidden;white-space:nowrap}
+#status .sp{flex:1}
+#status .c{cursor:pointer}
+#status .c:hover{text-decoration:underline}
+#extm{position:fixed;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;z-index:50}
+#extm[hidden]{display:none}
+.box{width:min(720px,94vw);max-height:84vh;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.eh{display:flex;align-items:center;gap:10px;padding:10px 14px}
+.eh b{font-size:15px;font-weight:600}
+.eh input{flex:1;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:6px 10px;font:inherit}
+.eh input:focus{outline:1px solid var(--acc)}
+#ecats{display:flex;gap:6px;padding:0 14px 8px;flex-wrap:wrap}
+.chip{background:none;border:1px solid var(--line);color:var(--fg);border-radius:12px;padding:3px 12px;cursor:pointer}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#enote{padding:0 14px 6px;color:var(--dim);font-size:12px;min-height:16px}
+#elist{overflow:auto;flex:1;border-top:1px solid var(--line)}
+.ex{display:flex;gap:8px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+.ex .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ex small{color:var(--dim);overflow-wrap:anywhere}
+.ex button{border-radius:4px;padding:5px 12px;cursor:pointer;white-space:nowrap}
+.ex .go{background:var(--acc);color:#fff;border:0;font-weight:700;border-radius:8px}
+.ex .go:hover{background:var(--accd)}
+.ex .rm{background:none;color:var(--fg);border:1px solid var(--line)}
+.ex button:disabled{opacity:.6;cursor:default}
+.ef{display:flex;align-items:center;gap:12px;padding:10px 14px;border-top:1px solid var(--line);color:var(--dim);font-size:12px}
+.ef button{background:none;color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:5px 12px;cursor:pointer;white-space:nowrap}
+@media(max-width:800px){
+ body{overflow:auto}
+ #main{display:flex;flex-direction:column}
+ #side{height:130px;flex:none;border-right:0;border-bottom:1px solid var(--line)}
+ #ed{height:60vh;flex:none}
+ #split{display:none}
+ #right{height:80vh;flex:none}
+}
+</style>
+</head>
+<body>
+<script src="ai/theme-boot.js"></script>
+
+<div id="top">
+  <button id="burger" aria-label="Меню" aria-haspopup="true" aria-expanded="false" title="Меню"><span></span><span></span><span></span></button>
+  <span class="logo"><img src="ai/brand/mk-im-logo.png" width="34" height="34" alt="">HTML Live Editor</span>
+  <div id="menu" hidden>
+    <button class="run" id="bRun" data-k="Ctrl+Enter">▶ Запустить</button>
+    <hr>
+    <button id="bSideT" class="on keep">Файлы</button>
+    <button id="bExt">Расширения</button>
+    <button id="bFmt" data-k="Shift+Alt+F">Форматировать</button>
+    <button id="bCmd" data-k="F1">Палитра команд</button>
+    <button id="bFind" data-k="Ctrl+F">Поиск</button>
+    <hr>
+    <button id="bAuto" class="on keep" title="Запускать при вводе">Автозапуск</button>
+    <button id="bWrap" class="keep" data-k="Alt+Z">Перенос строк</button>
+    <button id="bMap" class="on keep">Миникарта</button>
+    <button id="bTheme" class="keep">Тема</button>
+    <button id="bMinus" class="keep" title="Уменьшить шрифт">A−&nbsp; Шрифт меньше</button>
+    <button id="bPlus" class="keep" title="Увеличить шрифт">A+&nbsp; Шрифт больше</button>
+    <hr>
+    <button id="bOpen">Открыть файлы или ZIP</button>
+    <button id="bSave" data-k="Ctrl+S">Скачать файл</button>
+    <button id="bZip">Скачать ZIP</button>
+    <button id="bTab">Открыть в браузере</button>
+    <button id="bReset">Сбросить</button>
+  </div>
+  <span class="sp"></span><span class="mk-top-note">Веб-редактор</span>
+  <button id="mk-toggle" aria-expanded="false" aria-controls="mk-panel"><img src="ai/brand/mk-im-logo.png" width="23" height="23" alt="">Mk_Im AI</button>
+  <input type="file" id="file" multiple hidden>
+</div>
+
+<div id="main">
+  <aside id="side">
+    <div class="sh"><b>Файлы</b><button class="ib" id="bNew" title="Новый файл">＋</button></div>
+    <div id="tree"></div>
+  </aside>
+  <div id="ed">
+    <div id="tabs"></div>
+    <div id="editorWrap">
+      <div id="editor"></div>
+      <div id="empty">Нет открытых файлов.<br>Выберите файл слева или создайте новый (＋).</div>
+      <div id="msg">Загрузка редактора Monaco…</div>
+    </div>
+  </div>
+  <div id="split" title="Потяните, чтобы изменить ширину"></div>
+  <div id="right">
+    <div class="pbar">
+      <span class="dots"><i></i><i></i><i></i></span><b>Результат</b><span id="pname"></span>
+      <span class="dev">
+        <button data-w="100%" class="on">Десктоп</button>
+        <button data-w="768px">Планшет</button>
+        <button data-w="375px">Телефон</button>
+      </span>
+    </div>
+    <div id="stage"><iframe id="preview" sandbox="allow-scripts allow-modals allow-forms allow-popups"></iframe></div>
+    <div id="cons">
+      <div id="cbar"><b>Консоль</b><span id="cnt">0</span><button id="bClear">Очистить</button><button id="bCons">▾</button></div>
+      <div id="log"></div>
+    </div>
+  </div>
+</div>
+
+<div id="extm" hidden>
+  <div class="box" role="dialog" aria-label="Расширения">
+    <div class="eh"><b>Расширения</b><input id="eq" placeholder="Поиск расширений…"><button class="ib" id="eclose" title="Закрыть (Esc)">✕</button></div>
+    <div id="ecats"></div>
+    <div id="enote"></div>
+    <div id="elist"></div>
+    <div class="ef"><button id="eurl">Установить из URL…</button><span>Скрипты-расширения получают полный доступ к редактору — ставьте только доверенные.</span></div>
+  </div>
+</div>
+
+<div id="status">
+  <span id="sRun">Готово</span>
+  <span class="sp"></span>
+  <span id="sPos">Строка 1, столбец 1</span>
+  <span class="c" id="sTab" title="Размер табуляции">Пробелов: 2</span>
+  <span>UTF-8</span>
+  <span id="sLang">HTML</span>
+  <span id="sZoom">14px</span>
+</div>
+
+<script src="ai/editor-project.js"></script>
+<script src="ai/vendor/emmet-monaco-es/dist/emmet-monaco.min.js"></script>
+<script src="ai/emmet-adapter.js"></script>
+<script src="ai/editor-lifecycle.js"></script>
+<script src="ai/vendor/monaco-editor/min/vs/loader.js" onerror="fail()"></script>
+<script src="ai/editor-ui.js"></script>
+<script src="ai/bridge.js"></script>
+<script type="module" src="ai/assistant.js"></script>
+</body>
+</html>

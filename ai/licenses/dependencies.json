@@ -1,0 +1,179 @@
+[
+  {
+    "name": "monaco-editor",
+    "version": "0.52.2",
+    "url": "https://registry.npmjs.org/monaco-editor/-/monaco-editor-0.52.2.tgz",
+    "license": "MIT",
+    "sha256": "c280cdcf0b0c13d1a2bf01af958d4387ed06d7f6c918401d00c4adcae1bc72b6"
+  },
+  {
+    "name": "emmet-monaco-es",
+    "version": "5.3.1",
+    "url": "https://registry.npmjs.org/emmet-monaco-es/-/emmet-monaco-es-5.3.1.tgz",
+    "license": "MIT",
+    "sha256": "4282dd4834324c131ca6e78910a543a25982079cebfb79c071ada2cec4f4110b"
+  },
+  {
+    "name": "minisearch",
+    "version": "7.1.2",
+    "url": "https://registry.npmjs.org/minisearch/-/minisearch-7.1.2.tgz",
+    "license": "MIT",
+    "sha256": "dec2aa69c1874d774473e161562a3bbe08a18a9e98725847681f15daf1967f54"
+  },
+  {
+    "name": "marked",
+    "version": "15.0.12",
+    "url": "https://registry.npmjs.org/marked/-/marked-15.0.12.tgz",
+    "license": "MIT",
+    "sha256": "39a847a896af15b2846f927da55d444619ea55a55c236e10333056474b793aaa"
+  },
+  {
+    "name": "dompurify",
+    "version": "3.2.7",
+    "url": "https://registry.npmjs.org/dompurify/-/dompurify-3.2.7.tgz",
+    "license": "(MPL-2.0 OR Apache-2.0)",
+    "sha256": "e6e0410255ad080c4efc43d797348f372b0c2d94218321c8ed0b83ba57f42e43"
+  },
+  {
+    "name": "acorn",
+    "version": "8.14.1",
+    "url": "https://registry.npmjs.org/acorn/-/acorn-8.14.1.tgz",
+    "license": "MIT",
+    "sha256": "e9ca7f9939683a07d74565636ab8cc29f5fbc886a3e7a54af22c2f9e0f59930f"
+  },
+  {
+    "name": "prettier",
+    "version": "3.3.3",
+    "url": "https://registry.npmjs.org/prettier/-/prettier-3.3.3.tgz",
+    "license": "MIT",
+    "sha256": "2f1ecb0ab57a588e0d4d40d3d45239e71ebd8f0190199d0d3f87fe2283639f46"
+  },
+  {
+    "name": "jszip",
+    "version": "3.10.1",
+    "url": "https://registry.npmjs.org/jszip/-/jszip-3.10.1.tgz",
+    "license": "(MIT OR GPL-3.0-or-later)",
+    "sha256": "5117f4a2a645aeb307bf3b829c575ad58135cc97e75291e594532ab5b5b21b23"
+  },
+  {
+    "name": "bootstrap",
+    "version": "5.3.3",
+    "url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.3.tgz",
+    "license": "MIT",
+    "sha256": "38cee936dbd80138de6775683149f22e9226fc2d654392337a921f53000c789e"
+  },
+  {
+    "name": "jquery",
+    "version": "3.7.1",
+    "url": "https://registry.npmjs.org/jquery/-/jquery-3.7.1.tgz",
+    "license": "MIT",
+    "sha256": "68a9f787516da47c680e09c187bcbac4536b6f85d90eb882844e12919e583f53"
+  },
+  {
+    "name": "@fortawesome/fontawesome-free",
+    "version": "6.5.2",
+    "url": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.5.2.tgz",
+    "license": "(CC-BY-4.0 AND OFL-1.1 AND MIT)",
+    "sha256": "1622d514686c299db3ffe9405c4f124778ce812658f66282d4524247e66fff9c"
+  },
+  {
+    "name": "animate.css",
+    "version": "4.1.1",
+    "url": "https://registry.npmjs.org/animate.css/-/animate.css-4.1.1.tgz",
+    "license": "MIT",
+    "sha256": "c51565d3706f687a14b5d919a9743a2feb45d7b7915823d67e6a3ab30759fa75"
+  },
+  {
+    "name": "alpinejs",
+    "version": "3.14.1",
+    "url": "https://registry.npmjs.org/alpinejs/-/alpinejs-3.14.1.tgz",
+    "license": "MIT",
+    "sha256": "d45e298a8d20c5b8af9088e4cdcf12de998988e4d6004bd1ce30057b523e2ea4"
+  },
+  {
+    "name": "vue",
+    "version": "3.4.38",
+    "url": "https://registry.npmjs.org/vue/-/vue-3.4.38.tgz",
+    "license": "MIT",
+    "sha256": "5ffd19d4efcf360f4cce2f49d5bf2481527db90f90255b2855c560de61df31b6"
+  },
+  {
+    "name": "react",
+    "version": "18.3.1",
+    "url": "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
+    "license": "MIT",
+    "sha256": "8d9bed01a672e7eaf387942d781ad47c6a43089a30a0306060f9fd5ac7870347"
+  },
+  {
+    "name": "react-dom",
+    "version": "18.3.1",
+    "url": "https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz",
+    "license": "MIT",
+    "sha256": "031d4427a99f2f3f6cac18bbbf308594a67e4f47d10f4896fdec446505b040e0"
+  },
+  {
+    "name": "@babel/standalone",
+    "version": "7.25.6",
+    "url": "https://registry.npmjs.org/@babel/standalone/-/standalone-7.25.6.tgz",
+    "license": "MIT",
+    "sha256": "46ea21b8622d316dd359964a61ac84ce841be8024f1cadbd2c6fed2b88876bc5"
+  },
+  {
+    "name": "gsap",
+    "version": "3.12.5",
+    "url": "https://registry.npmjs.org/gsap/-/gsap-3.12.5.tgz",
+    "license": "Standard 'no charge' license: https://gsap.com/standard-license. Club GSAP members get more: https://gsap.com/licensing/. Why GreenSock doesn't employ an MIT license: https://gsap.com/why-license/",
+    "sha256": "134ab4f04f6d98d5fd55f89b6f07726a3b9660c483d4ca31acc0efec62fd5236"
+  },
+  {
+    "name": "chart.js",
+    "version": "4.4.3",
+    "url": "https://registry.npmjs.org/chart.js/-/chart.js-4.4.3.tgz",
+    "license": "MIT",
+    "sha256": "412a272252a72eace5bbe65dd31f0332a317d8bf879880b8535c2633b45b6546"
+  },
+  {
+    "name": "@fontsource/nunito",
+    "version": "5.1.1",
+    "url": "https://registry.npmjs.org/@fontsource/nunito/-/nunito-5.1.1.tgz",
+    "license": "OFL-1.1",
+    "sha256": "5ca635679fb0c6bea5f1c9d877a0c1b2cb7f6c3c1855bb999aac84c55a77f9e8"
+  },
+  {
+    "name": "@fontsource/jetbrains-mono",
+    "version": "5.1.1",
+    "url": "https://registry.npmjs.org/@fontsource/jetbrains-mono/-/jetbrains-mono-5.1.1.tgz",
+    "license": "OFL-1.1",
+    "sha256": "5c6f036e4a1dd000d3347b40f3800f0bd5c19ccb06815f0c377bf75e5f0f80b6"
+  },
+  {
+    "name": "llama-win",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12099/llama-b12099-bin-win-cpu-x64.zip",
+    "sha256": "ba751a91caeb8f5492c408386a46c9e0eba7da599c81bce1383260342e2b672b"
+  },
+  {
+    "name": "llama-linux",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12099/llama-b12099-bin-ubuntu-x64.tar.gz",
+    "sha256": "18170e23151bc511265f7c6bc8f25db18dc8b990da4a091dd1ae12eabe3efdcf"
+  },
+  {
+    "name": "python-win",
+    "url": "https://www.python.org/ftp/python/3.12.9/python-3.12.9-embed-amd64.zip",
+    "sha256": "615861fb801e8b04c847598db4e1e46e4b046295017caa37cb5486dde72b5865"
+  },
+  {
+    "name": "mdn.tar.gz",
+    "url": "https://codeload.github.com/mdn/content/tar.gz/35b1d907e22f58fcd01fc5d3d22f1e73089c7f3d",
+    "sha256": "b4849a8c3678c0f7b63b001566d8e7a1a04aa406836cf8db61732cbf3eb3f08e"
+  },
+  {
+    "name": "ru.tar.gz",
+    "url": "https://codeload.github.com/mdn/translated-content/tar.gz/82a8d90c2b07b799463ace628b7c9e00d9248813",
+    "sha256": "21eca63eb1ccc33fccab4ce37d6b6db5d69e407b9929516210bf77135150f37a"
+  },
+  {
+    "name": "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/resolve/ebb2015119c907b064c512bf053e945850b5875f/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32"
+  }
+]

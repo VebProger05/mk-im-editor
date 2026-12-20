@@ -1,0 +1,79 @@
+{
+  "bugs": {
+    "url": "https://github.com/troy351/emmet-monaco-es/issues"
+  },
+  "dist": {
+    "shasum": "757063f75df3141dafc4868137396326abbd6709",
+    "tarball": "https://registry.npmjs.org/emmet-monaco-es/-/emmet-monaco-es-5.3.1.tgz",
+    "fileCount": 18,
+    "integrity": "sha512-XYq6d8sTYa0gq1VpdsvufZ3LgviPjExZMLExMPk1vGonDRApSnr/F2X6/iA4wC2Ay84IYi2nnNtbSGSZLe//aw==",
+    "signatures": [
+      {
+        "sig": "MEYCIQDGTBoOcHdK/fO73YX7KQkC/nmnE5dRQv7puJfzgH1NewIhAL9pqmt4bz555NK5tc9R5bg53ar4jmXOWX0g8cFytPF0",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "unpackedSize": 1234563
+  },
+  "main": "dist/emmet-monaco.common.js",
+  "name": "emmet-monaco-es",
+  "author": {
+    "name": "Troy"
+  },
+  "module": "dist/emmet-monaco.esm.js",
+  "gitHead": "cebd6265fb495c75bd1db9b2f7425f2f858c0761",
+  "license": "MIT",
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c --watch"
+  },
+  "typings": "index.d.ts",
+  "_npmUser": {
+    "name": "troy351",
+    "email": "troysdc@gmail.com"
+  },
+  "homepage": "https://github.com/troy351/emmet-monaco-es",
+  "keywords": [
+    "emmet",
+    "emmet-plugin",
+    "monaco-editor"
+  ],
+  "repository": {
+    "url": "git+https://github.com/troy351/emmet-monaco-es.git",
+    "type": "git"
+  },
+  "_npmVersion": "10.2.3",
+  "description": "emmet plugin for monaco-editor",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "troy351",
+      "email": "troysdc@gmail.com"
+    }
+  ],
+  "sideEffects": false,
+  "_nodeVersion": "20.10.0",
+  "dependencies": {
+    "emmet": "^2.4.6"
+  },
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "tslib": "^2.6.2",
+    "rollup": "^4.12.0",
+    "typescript": "^5.3.3",
+    "monaco-editor": "^0.46.0",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@rollup/plugin-node-resolve": "^15.2.3"
+  },
+  "peerDependencies": {
+    "monaco-editor": ">=0.22.0"
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/emmet-monaco-es_5.3.1_1708396937827_0.732364223925871",
+    "host": "s3://npm-registry-packages"
+  },
+  "_id": "emmet-monaco-es@5.3.1",
+  "version": "5.3.1"
+}

@@ -1,0 +1,80 @@
+{
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "dist": {
+    "shasum": "451e9a592c46582e61f28311b0dfe5a222f499bf",
+    "tarball": "https://registry.npmjs.org/@fontsource/jetbrains-mono/-/jetbrains-mono-5.1.1.tgz",
+    "fileCount": 325,
+    "integrity": "sha512-5rwvmdQQpXev4LlBX1P+7h2dguu6iwW/9Npjde4+DEq+HgpVJI/7QY8DI1NVVFdvLtXZNP+vO2L/5BQED6FUhA==",
+    "signatures": [
+      {
+        "sig": "MEUCIE8hCutxNDZFP4BCm6ziiILOVEcGbHZp8iLHuhMHYMEjAiEA/MyVHd8xzcLMTGDrJPkk+moPOOXvmROPM8oWpauDxuY=",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/@fontsource%2fjetbrains-mono@5.1.1",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 1805109
+  },
+  "main": "index.css",
+  "name": "@fontsource/jetbrains-mono",
+  "author": {
+    "name": "Google Inc."
+  },
+  "gitHead": "d8712d5a35b03982fc499ba52529897aa7b2e833",
+  "license": "OFL-1.1",
+  "_npmUser": {
+    "name": "lotusdevshack",
+    "email": "declininglotus@gmail.com"
+  },
+  "homepage": "https://fontsource.org/fonts/jetbrains-mono",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "jetbrains-mono",
+    "JetBrains Mono",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "repository": {
+    "url": "git+https://github.com/fontsource/font-files.git",
+    "type": "git",
+    "directory": "fonts/google/jetbrains-mono"
+  },
+  "_npmVersion": "10.7.0",
+  "description": "Self-host the JetBrains Mono font in a neatly bundled NPM package.",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "jwr1",
+      "email": "dev@jwr.one"
+    },
+    {
+      "name": "lotusdevshack",
+      "email": "declininglotus@gmail.com"
+    }
+  ],
+  "publishHash": "5244aa5f49068d52",
+  "_nodeVersion": "18.20.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "_hasShrinkwrap": false,
+  "_npmOperationalInternal": {
+    "tmp": "tmp/jetbrains-mono_5.1.1_1728175907205_0.2292551646608174",
+    "host": "s3://npm-registry-packages"
+  },
+  "_id": "@fontsource/jetbrains-mono@5.1.1",
+  "version": "5.1.1"
+}

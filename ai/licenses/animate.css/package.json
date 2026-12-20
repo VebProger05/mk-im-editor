@@ -1,0 +1,111 @@
+{
+  "bugs": {
+    "url": "https://github.com/animate-css/animate.css/issues"
+  },
+  "dist": {
+    "shasum": "614ec5a81131d7e4dc362a58143f7406abd68075",
+    "tarball": "https://registry.npmjs.org/animate.css/-/animate.css-4.1.1.tgz",
+    "fileCount": 107,
+    "integrity": "sha512-+mRmCTv6SbCmtYJCN4faJMNFVNN5EuCTTprDTAo7YzIGji2KADmakjVA3+8mVDkZ2Bf09vayB35lSQIex2+QaQ==",
+    "signatures": [
+      {
+        "sig": "MEUCIGRIH6s8QhVdhI81PscBEL5GV373EbNTy7YrXrrpEp0uAiEA0glV+bjzFNIzzghN/VNL7kfQeGo+ZfQmn6LwwvkjHWc=",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "unpackedSize": 279124,
+    "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJh2jcOCRA9TVsSAnZWagAAAasP/RBkJyiMzYWaG+weWW3h\n1644JyjNTlVChoIK8Dx0KZdC2b3ast1U6KGPDhO86Rpt45wrBiCiRokUIBYT\nceFX9KObc5/ddW3QoHTf1jAt8JY+aQy5ig6Az/IOvO8hsr9U8J9dK/Kjixjr\n6e29u8XLFnREl3t2Yg9NKmBKqGadOuqqQwOZtHWkIgBwA1uCVDpvfhu3kNSW\nwCHThW13JSUBL7YIELo7+RSyH+TM60B44/ANlmDgH19UxoGprD3ibkNWXPnG\nbFjkC4qdqckS4hzMgjVVlC8OgTSAVxsRpSIdrOqDttQVoeGVlEjq9UlxJ2Nm\nYxei9EtsNRJM9fKKHmZYsxX3xrAxUod2sUM2AH+Vk8eeipfwI5r1f2KGyFdv\nx+4og3nJPiXdbwHc5ICg3jRE4lqGWaPEhHp6aQ0UNYLu1ACbDJCP/6lnD37y\nxV3Ss8RsgIPbXYPfnfJxjHphnGgiCZQ7qEk1mMEGvG25tb6TJrLdUbcSPC4g\nc4uu7F7mxsTklcbNnXnUBYUM4aWbyJddq8hhD0FI5O+AqchxpieQjGoq+t/O\npol80ivO1v/SsByxAt0TS0MGHF8OA6VNlrjeaKvPxlB+4nBxObWfQeCpZ7eg\nfs60RkS5Jc3Jr+IirKCweq+kH2etmHr/LyrKWDUBXAj2EZLwMmhwMdBZikEe\n3Ut/\r\n=Cwjp\r\n-----END PGP SIGNATURE-----\r\n"
+  },
+  "jspm": {
+    "main": "animate.css!",
+    "format": "global",
+    "directories": {
+      "lib": "./"
+    }
+  },
+  "main": "animate.css",
+  "name": "animate.css",
+  "husky": {
+    "hooks": {
+      "pre-commit": "npm-run-all start precommit"
+    }
+  },
+  "style": "./animate.css",
+  "author": {
+    "name": "Animate.css"
+  },
+  "gitHead": "4aa415199dd4ed7d877d10343e745e8bbb4b7a0c",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx postcss source/animate.css -o animate.css --no-map --env development -w",
+    "raw": "npx postcss source/animate.css -o animate.css --no-map --env development",
+    "docs": "npm-run-all docs:library docs:pages",
+    "prod": "npx postcss source/animate.css -o animate.min.css --no-map --env production",
+    "start": "npm-run-all raw prod compat",
+    "compat": "npx postcss source/animate.css -o animate.compat.css --no-map --env compat",
+    "format": "prettier --write \"**/*.{js,json,md,css}\"",
+    "version": "npm-run-all start docs && git add -A docs animate.css animate.min.css animate.compat.css",
+    "precommit": "lint-staged",
+    "docs:pages": "node ./docsSource/index.js",
+    "postversion": "git push && git push --tags",
+    "docs:library": "npx postcss source/animate.css -o ./docs/animate.min.css --no-map --env production"
+  },
+  "_npmUser": {
+    "name": "eltonmesquita",
+    "email": "callmeelton@gmail.com"
+  },
+  "homepage": "https://animate.style/",
+  "repository": {
+    "url": "git+https://github.com/animate-css/animate.css.git",
+    "type": "git"
+  },
+  "_npmVersion": "6.14.5",
+  "description": "[![GitHub Version](https://img.shields.io/github/release/daneden/animate.css.svg?style=for-the-badge)](https://github.com/daneden/animate.css) [![Github Star](https://img.shields.io/github/stars/daneden/animate.css.svg?style=for-the-badge)](https://github",
+  "directories": {},
+  "lint-staged": {
+    "*.{js,json,md,css}": [
+      "prettier --write"
+    ]
+  },
+  "maintainers": [
+    {
+      "name": "dte",
+      "email": "dan.eden@me.com"
+    },
+    {
+      "name": "eltonmesquita",
+      "email": "callmeelton@gmail.com"
+    }
+  ],
+  "_nodeVersion": "12.16.1",
+  "browserslist": [
+    "> 3%",
+    "last 2 versions"
+  ],
+  "animateConfig": {
+    "prefix": "animate__"
+  },
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "husky": "^4.2.5",
+    "eslint": "^7.8.1",
+    "cssnano": "^4.1.10",
+    "postcss": "^7.0.27",
+    "prettier": "^2.1.1",
+    "lint-staged": "^10.3.0",
+    "markdown-it": "^11.0.0",
+    "npm-run-all": "^4.1.5",
+    "postcss-cli": "^7.1.2",
+    "autoprefixer": "^9.7.6",
+    "postcss-header": "^2.0.0",
+    "postcss-import": "^12.0.1",
+    "postcss-prefixer": "^2.1.2",
+    "postcss-preset-env": "^6.7.0"
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/animate.css_4.1.1_1599477970254_0.8185259308387121",
+    "host": "s3://npm-registry-packages"
+  },
+  "_id": "animate.css@4.1.1",
+  "version": "4.1.1"
+}

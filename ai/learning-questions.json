@@ -1,0 +1,38 @@
+{
+  "1": [
+    {"id":"html-01","text":"Какой тег задаёт главный заголовок страницы?","options":["<header>","<h1>","<title>","<strong>"],"correct":1},
+    {"id":"html-02","text":"Какой атрибут тега <a> указывает адрес страницы, на которую ведёт ссылка?","options":["target","id","src","href"],"correct":3},
+    {"id":"html-03","text":"Какой атрибут задаёт текстовое описание изображения для скринридера?","options":["alt","width","srcset","name"],"correct":0},
+    {"id":"html-04","text":"Какой тег создаёт нумерованный список?","options":["<ul>","<li>","<ol>","<dl>"],"correct":2},
+    {"id":"html-05","text":"В какой части HTML-документа размещают элемент <title>?","options":["Внутри <main>","Внутри <body>","Внутри <footer>","Внутри <head>"],"correct":3},
+    {"id":"html-06","text":"Как связать <label> с полем ввода, если поле находится рядом с подписью?","options":["Задать label атрибут src","Указать в for значение id поля","Использовать одинаковый placeholder","Задать id только у label"],"correct":1},
+    {"id":"html-07","text":"Какой тег обозначает основное содержимое страницы?","options":["<main>","<nav>","<section>","<aside>"],"correct":0},
+    {"id":"html-08","text":"Какое значение type у кнопки формы отправляет данные формы?","options":["reset","button","submit","form"],"correct":2},
+    {"id":"html-09","text":"Какой тег обозначает одну строку таблицы?","options":["<td>","<caption>","<th>","<tr>"],"correct":3},
+    {"id":"html-10","text":"Какой синтаксис используется для HTML-комментария?","options":["/* комментарий */","<!-- комментарий -->","// комментарий","# комментарий"],"correct":1}
+  ],
+  "2": [
+    {"id":"css-01","text":"Какой CSS-селектор выбирает все элементы с классом card?","options":["#card",".card","card",":card"],"correct":1},
+    {"id":"css-02","text":"Какое свойство задаёт отступ между содержимым элемента и его границей?","options":["margin","outline","padding","gap"],"correct":2},
+    {"id":"css-03","text":"Какое свойство задаёт цвет текста?","options":["color","background-color","font-style","border-color"],"correct":0},
+    {"id":"css-04","text":"Какая декларация включает Flexbox на контейнере?","options":["position: flex","justify-content: flex","flex-direction: flex","display: flex"],"correct":3},
+    {"id":"css-05","text":"Что задаёт правило grid-template-columns: 1fr 1fr?","options":["Две одинаковые строки","Два одинаковых столбца","Два внешних отступа","Два столбца по одному пикселю"],"correct":1},
+    {"id":"css-06","text":"Как выбрать элемент с id=\"menu\"?","options":[".menu","menu","#menu","@menu"],"correct":2},
+    {"id":"css-07","text":"Как указать стили, когда курсор мыши находится над элементом?","options":["Использовать :hover","Использовать ::before","Использовать :checked","Использовать :first-child"],"correct":0},
+    {"id":"css-08","text":"Какой блок CSS позволяет применить правила при заданной ширине экрана?","options":["@font-face","@keyframes","@layer","@media"],"correct":3},
+    {"id":"css-09","text":"Какой HTML-тег обычно подключает внешний файл CSS?","options":["<script>","<style>","<link>","<meta>"],"correct":2},
+    {"id":"css-10","text":"Какое описание элемента <nav> верно?","options":["Группа навигационных ссылок","Табличная строка","Текстовое поле","Список метаданных"],"correct":0}
+  ],
+  "3": [
+    {"id":"js-01","text":"Чему равно n после выполнения let n = 2; n += 3; ?","options":["2","3","5","23"],"correct":2},
+    {"id":"js-02","text":"Что возвращает document.querySelector(\".item\") при наличии совпадений?","options":["Первый подходящий элемент","Массив всех элементов","Текст всех подходящих элементов","Имя CSS-класса"],"correct":0},
+    {"id":"js-03","text":"Как подписаться на нажатие кнопки из файла JavaScript?","options":["button.on(\"click\")","button.click(handler)","button.addEventListener(handler, \"click\")","button.addEventListener(\"click\", handler)"],"correct":3},
+    {"id":"js-04","text":"Как записать новый текст в элемент через свойство textContent?","options":["element.value(\"Готово\")","element.textContent = \"Готово\"","element.textContent(\"Готово\")","element.setText(\"Готово\")"],"correct":1},
+    {"id":"js-05","text":"Что делает метод массива filter()?","options":["Сортирует исходный массив","Находит только первый подходящий элемент","Возвращает новый массив прошедших проверку элементов","Возвращает количество элементов"],"correct":2},
+    {"id":"js-06","text":"Каков результат 3 === \"3\" в JavaScript?","options":["false","true","undefined","Будет ошибка синтаксиса"],"correct":0},
+    {"id":"js-07","text":"Когда выполнится тело оператора if (count > 0)?","options":["При count меньше нуля","При любом count","При count равном нулю","При count больше нуля"],"correct":3},
+    {"id":"js-08","text":"Какое CSS-свойство удобно использовать, чтобы элемент занял две явно заданные колонки Grid?","options":["line-height","grid-column","vertical-align","border-width"],"correct":1},
+    {"id":"js-09","text":"Что делает display: none?","options":["Скрывает элемент и оставляет его место","Меняет прозрачность верхнего фона","Скрывает элемент и убирает его из раскладки","Запрещает менять стили элемента"],"correct":2},
+    {"id":"js-10","text":"Какой атрибут HTML-элемента <script> указывает путь к внешнему файлу JavaScript?","options":["src","href","style","value"],"correct":0}
+  ]
+}

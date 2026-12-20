@@ -1,0 +1,52 @@
+{
+  "name": "@mhsdesign/jit-browser-tailwindcss",
+  "description": "Jit Browser Tailwindcss",
+  "workspaces": [
+    "examples/*",
+    "tests/*"
+  ],
+  "module": "dist/module.esm.js",
+  "main": "dist/module.esm.js",
+  "unpkg": "dist/cdn.min.js",
+  "files": [
+    "index.d.ts",
+    "dist/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "example1": "npm --workspace esbuild-demo start",
+    "example2": "npm --workspace esbuild-demo-worker start",
+    "example3": "npm --workspace script-tag start",
+    "test": "npm --workspace unit-tests run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mhsdesign/jit-browser-tailwindcss.git"
+  },
+  "keywords": [
+    "tailwind",
+    "tailwindcss"
+  ],
+  "author": "Marc Henry Schultz",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mhsdesign/jit-browser-tailwindcss/issues"
+  },
+  "dependencies": {
+    "color-name": "^1.0.0",
+    "didyoumean": "^1.0.0",
+    "dlv": "^1.0.0",
+    "postcss": "^8.0.0",
+    "postcss-js": "^4.0.0",
+    "postcss-nested": "^5.0.0",
+    "postcss-selector-parser": "^6.0.0",
+    "postcss-value-parser": "^4.0.0",
+    "quick-lru": "^5.0.0",
+    "tailwindcss": "~3.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.15.0"
+  },
+  "version": "0.4.2"
+}

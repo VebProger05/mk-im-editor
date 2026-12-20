@@ -1,0 +1,160 @@
+{
+  "bin": {
+    "marked": "bin/marked.js"
+  },
+  "man": [
+    "man/marked.1"
+  ],
+  "bugs": {
+    "url": "http://github.com/markedjs/marked/issues"
+  },
+  "dist": {
+    "shasum": "30722c7346e12d0a2d0207ab9b0c4f0102d86c4e",
+    "tarball": "https://registry.npmjs.org/marked/-/marked-15.0.12.tgz",
+    "fileCount": 16,
+    "integrity": "sha512-8dD6FusOQSrpv9Z1rdNMdlSgQOIP880DHqnohobOmYLElGEqAL/JvxvuxZO16r4HtjTlfPRDC1hbvxC9dPN2nA==",
+    "signatures": [
+      {
+        "sig": "MEYCIQCRp/2va+VJSg9mivgEd6SztYxUqZKgtx0bkZq7xPW/mQIhAKIaKmJ5aM6xT81v9UoVydEsQJiGzJUdnDE2BHYCrQ3h",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/marked@15.0.12",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 757923
+  },
+  "main": "./lib/marked.cjs",
+  "name": "marked",
+  "tags": [
+    "markdown",
+    "markup",
+    "html"
+  ],
+  "type": "module",
+  "types": "./lib/marked.d.ts",
+  "author": {
+    "name": "Christopher Jeffrey"
+  },
+  "module": "./lib/marked.esm.js",
+  "browser": "./lib/marked.umd.js",
+  "engines": {
+    "node": ">= 18"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./lib/marked.d.ts",
+        "default": "./lib/marked.esm.js"
+      },
+      "default": {
+        "types": "./lib/marked.d.cts",
+        "default": "./lib/marked.cjs"
+      }
+    },
+    "./bin/marked": "./bin/marked.js",
+    "./package.json": "./package.json",
+    "./marked.min.js": "./marked.min.js"
+  },
+  "gitHead": "b4eb83bbb48107720d95162ccecf829ba16be91e",
+  "license": "MIT",
+  "scripts": {
+    "lint": "eslint --fix",
+    "test": "npm run build && npm run test:specs && npm run test:unit",
+    "bench": "npm run build && node test/bench.js",
+    "build": "npm run build:esbuild && npm run build:types && npm run build:man",
+    "rules": "node test/rules.js",
+    "test:all": "npm test && npm run test:umd && npm run test:cjs && npm run test:types && npm run test:lint",
+    "test:cjs": "node test/cjs-test.cjs",
+    "test:umd": "node test/umd-test.js",
+    "build:man": "marked-man man/marked.1.md > man/marked.1",
+    "test:lint": "eslint",
+    "test:only": "npm run build && npm run test:specs:only && npm run test:unit:only",
+    "test:unit": "node --test --test-reporter=spec test/unit/*.test.js",
+    "build:docs": "npm run build && node docs/build.js",
+    "test:redos": "node test/recheck.js > vuln.js",
+    "test:specs": "node --test --test-reporter=spec test/run-spec-tests.js",
+    "test:types": "tsc --project tsconfig-type-test.json && attw -P --exclude-entrypoints ./bin/marked ./marked.min.js",
+    "build:reset": "git checkout upstream/master lib/marked.cjs lib/marked.umd.js lib/marked.esm.js marked.min.js",
+    "build:types": "tsc && dts-bundle-generator --export-referenced-types --project tsconfig.json -o lib/marked.d.ts src/marked.ts && dts-bundle-generator --export-referenced-types --project tsconfig.json -o lib/marked.d.cts src/marked.ts",
+    "test:update": "node test/update-specs.js",
+    "build:esbuild": "node esbuild.config.js",
+    "test:unit:only": "node --test --test-only --test-reporter=spec test/unit/*.test.js",
+    "test:specs:only": "node --test --test-only --test-reporter=spec test/run-spec-tests.js"
+  },
+  "_npmUser": {
+    "name": "tonybrix",
+    "email": "tony@brix.ninja"
+  },
+  "homepage": "https://marked.js.org",
+  "keywords": [
+    "markdown",
+    "markup",
+    "html"
+  ],
+  "repository": {
+    "url": "git://github.com/markedjs/marked.git",
+    "type": "git"
+  },
+  "_npmVersion": "10.8.2",
+  "description": "A markdown parser built for speed",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "chjj",
+      "email": "chjjeffrey@gmail.com"
+    },
+    {
+      "name": "styfle",
+      "email": "steven@ceriously.com"
+    },
+    {
+      "name": "amidknight",
+      "email": "josh@8fold.pro"
+    },
+    {
+      "name": "tonybrix",
+      "email": "tony@brix.ninja"
+    }
+  ],
+  "_nodeVersion": "22.15.0",
+  "publishConfig": {
+    "provenance": true
+  },
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "tslib": "^2.8.1",
+    "eslint": "^9.27.0",
+    "cheerio": "1.0.0",
+    "esbuild": "^0.25.3",
+    "recheck": "^4.5.0",
+    "titleize": "^4.0.0",
+    "cross-env": "^7.0.3",
+    "commonmark": "0.31.2",
+    "marked-man": "^2.1.0",
+    "typescript": "5.8.3",
+    "markdown-it": "14.1.0",
+    "highlight.js": "^11.11.1",
+    "marked-highlight": "^2.2.1",
+    "semantic-release": "^24.2.4",
+    "@markedjs/testutils": "14.1.1-0",
+    "dts-bundle-generator": "^9.5.1",
+    "@arethetypeswrong/cli": "^0.18.1",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/npm": "^12.0.1",
+    "@markedjs/eslint-config": "^1.0.12",
+    "@semantic-release/github": "^11.0.2",
+    "esbuild-plugin-umd-wrapper": "^3.0.0",
+    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/release-notes-generator": "^14.0.3"
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/marked_15.0.12_1747717390454_0.8692485403635095",
+    "host": "s3://npm-registry-packages-npm-production"
+  },
+  "_id": "marked@15.0.12",
+  "version": "15.0.12"
+}
